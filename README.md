@@ -58,10 +58,9 @@ python main.py
 
 Enter requests at the `>` prompt, such as `Create a project called Alpha for customer Acme` or `list projects`. Type `quit` or `exit` to leave. Project data is read from and written to `projects.json` in the current working directory.
 
-On later runs, open Terminal, change to the virpluz_test directory, and activate
+On later runs, open Terminal, change to the directory, and activate
 the virtual environment before launching:
 
-   cd /path/to/virpluz_test
    source .venv/bin/activate
    python main.py
    
@@ -75,7 +74,7 @@ Each console request enters the `parse_intent` node, which uses the configured L
 ## Example console sessions
 
 ### Session 1
-""""""""""
+
 > create a project called Alpha for customer Acme 
 Done. Created project "Alpha" for customer Acme.
 > create project Beta for Globex 
@@ -102,10 +101,10 @@ Here are your projects (4):
 4. Delta — customer: Danny
 > exit
 Goodbye!
-""""""""""
+
 
 ### Session 2
-""""""""""
+
 > list projects
 Here are your projects (2):
 1. Alpha — customer: Acme
@@ -137,10 +136,10 @@ Project: Anchor
 - Status: Active
 - Notes: Done
 > exit
-""""""""""
+
 
 ### Session 3
-""""""""""
+
 > list porjects
 No projects found. You don't have any saved projects yet—try creating one first (for example: 'Create a project called Alpha for customer Acme').
 > create project Alpha for customer Acme
@@ -161,4 +160,4 @@ Deleted 1 project(s) with exact name 'Beta'.
 No projects found. You don't have any saved projects yet—try creating one first (for example: 'Create a project called Alpha for customer Acme').
 > quit
 Goodbye!
-""""""""""
+
